@@ -2,30 +2,30 @@
 # the guide (docs/04-write-your-sql.md). Change only the text inside the
 # quotes. projects/library_example/settings.py shows every one filled in.
 
-SITE_NAME = "My Capstone Project"            # the name at the top of every page
-TAGLINE = "One sentence about what this site keeps track of."
-ICON = "database"                            # any icon name from icons.getbootstrap.com
+SITE_NAME = "Movie Library"            # the name at the top of every page
+TAGLINE = "Explore Avengers, Sonic, and Marvel Movies."
+ICON = "film"                            # any icon name from icons.getbootstrap.com
 
-YOUR_NAME = "Your Name"
+YOUR_NAME = "Emanuel Climaco"
 COURSE = "CIS 4720"                          # or CIS 2020
-GITHUB_URL = ""                              # your repository address, once you have one
+GITHUB_URL = "https://github.com/eclimaco-svg/movie_library"                              # your repository address, once you have one
 
 # What one row on the Browse page is called, for example "recipe" and "recipes"
-ITEM = "item"
-ITEMS = "items"
+ITEM = "movie"
+ITEMS = "movies"
 
-BROWSE_TITLE = "All items"
-BROWSE_INTRO = "Every item, in order. Click one to see its details."
+BROWSE_TITLE = "All movies"
+BROWSE_INTRO = "Browse the movie collection and select a title for more details."
 
-DETAIL_RELATED_TITLE = "Related rows"
-DETAIL_RELATED_EMPTY = "Nothing related to this one yet."
+DETAIL_RELATED_TITLE = "No reviews have been added yet."
+DETAIL_RELATED_EMPTY = "Search by title,director, or genre."
 
 SEARCH_HINT = "Search by name"
 
-REPORT_TITLE = "Summary"
-REPORT_INTRO = "One sentence about what this report counts or averages."
+REPORT_TITLE = "Movies by Director"
+REPORT_INTRO = "The report compares movie totals and average ratings by director."
 
-ADD_TITLE = "Add an item"
+ADD_TITLE = "Add movie"
 
 # One entry for each box on the Add page, in the order they should appear.
 # The name must match a placeholder in queries/add.sql (name "title" fills
@@ -43,4 +43,12 @@ ADD_TITLE = "Add an item"
 #        "options": "queries/add_options.sql", "required": True},
 #       {"name": "pages", "label": "Pages", "type": "number"},
 #   ]
-ADD_FORM = []
+ADD_FORM = [
+    {"name": "title", "label": "Title", "type": "text", "required": True},
+    {"name": "release_year", "label": "Release Year", "type": "number", "required": True},
+    {"name": "runtime_minutes", "label": "Runtime Minutes", "type": "number", "required": True},
+    {"name": "director_id", "label": "Director", "type": "select",
+     "options": "queries/add_options.sql", "required": True},
+    {"name": "genre_id", "label": "Genre", "type": "select",
+     "options": "queries/genre_options.sql", "required": True},
+]

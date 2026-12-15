@@ -8,4 +8,9 @@
 
    The library version: projects/library_example/queries/add_author_options.sql
    Write your SQL below this comment. */
-
+-- Show the available directors.
+SELECT
+    director_id,
+    director_name
+FROM directors
+ORDER BY director_name;

@@ -7,3 +7,17 @@
    The library version: projects/library_example/queries/add.sql
    Write your SQL below this comment. */
 
+-- Add movie 
+INSERT INTO movies (
+    title,
+    release_year,
+    runtime_minutes,
+    director_id,
+    genre_id
+) VALUES (
+    :title,
+    :release_year,
+    :runtime_minutes,
+    :director_id,
+    :genre_id
+);

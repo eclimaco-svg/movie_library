@@ -1,11 +1,11 @@
-# My Capstone Project
+# Movie Library
 
 > **Students:** fill in this top section in Part 4, Step 13 of the guide. Replace everything in this box.
 
 **Live site:** https://your-app-name.onrender.com
-**Built by:** Your Name, CIS 4720
+**Built by:** Emanuel Climaco, CIS 4720
 
-One or two sentences about what your site keeps track of and who would use it.
+Movie Library is a website for browsing Avengers, Sonic, and related Marvel movies. Visitors can view movie details, search by title or director, read reviews, and add new movies to the collection.
 
 **Database design**
 
@@ -13,10 +13,10 @@ One or two sentences about what your site keeps track of and who would use it.
 
 | Table | What one row is |
 |---|---|
-| table_one | ... |
-| table_two | ... |
-| table_three | ... |
-
+| directors | One movie director |
+| genres| One movie genre |
+| movies | One movie connected to a director and genre |
+| Reviews | One review connected to a movie |
 ---
 
 ## About this starter

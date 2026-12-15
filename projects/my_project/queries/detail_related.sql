@@ -6,3 +6,12 @@
    The library version: projects/library_example/queries/detail_related.sql
    Write your SQL below this comment. */
 
+-- Show reviews for one movie.
+SELECT
+    r.reviewer_name AS "Reviewer",
+    r.rating AS "Rating",
+    r.review_text AS "Review",
+    r.review_date AS "Date"
+FROM reviews AS r
+WHERE r.movie_id = :id
+ORDER BY r.review_date DESC;
